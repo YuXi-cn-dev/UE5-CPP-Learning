@@ -68,6 +68,6 @@ UE5 C++ 学习记录
 
 *备注1：本仓库仅包含代码部分（Source、Config、uproject），UE C++ Gameplay 岗笔试题(基础版)，UE C++ Gameplay练习案例，不包含美术资产（Content），项目内的代码只是用于学习，克隆后需自行生成 Visual Studio 项目文件。*
 
-*备注2:11月的案例代码已更新至仓库。由于不含 Content，拉取代码后请自行右键 uproject 生成工程文件。C++ 框架已经完全搭好，蓝图只需要继承对应 C++ 类并挂载基础网格体（StaticMesh）即可跑通案例。*
+*备注2: 11月的案例代码已更新至仓库。由于不含 Content，拉取代码后请自行右键 uproject 生成工程文件。C++ 框架已经完全搭好，蓝图只需要继承对应 C++ 类并挂载基础网格体（StaticMesh）即可跑通案例。*
 
 ```
